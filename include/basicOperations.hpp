@@ -4,6 +4,7 @@
 using namespace std;
 
 // Funciones del submenú Operaciones básicas
+void mostrarMenuOperacionesBasicas();
 void sumar();
 void restar();
 void multiplicar();
