@@ -1,6 +1,5 @@
 #include "../include/mainMenu.hpp"
 
-
 void mostrarMenuPrincipal()
 {
     int opcion;
